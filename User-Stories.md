@@ -1,6 +1,6 @@
 # User Authentication
 
-## Sign Up:
+# Sign Up:
 
 As a new user, I want to be able to create an account so that I can access the communication features.
 
@@ -19,7 +19,7 @@ Acceptance Criteria:
 * If there are any validations, the "Sign Up" button should be disabled.
 * Upon successful signup, I should be logged in and redirected to the dashboard or home page.
 
-## Log in:
+# Log in:
 
 As a registered user, I want to be able to log in to my account securely to access my the servers I am a member of.
 
@@ -33,7 +33,7 @@ Acceptance Criteria:
 * If email/username or password does not pass validations, the error messages should appear below each incorrect field after user attempts to log in.
 * After a successful login, I should be redirected dashboard or home page.
 
-## Log out:
+# Log out:
 
 As a registered user, I want to be able to log out of my account securely to ensure security of my information.
 
@@ -42,7 +42,7 @@ Acceptance Criteria:
 * The settings page should have my email, username, and a "Log Out" button.
 * After logging out, I should be redirected to the landing page.
 
-## Home Page
+# Home Page
 
 As a logged in user, I should have a home page that gives me an overview of all the servers I am a part of, my username alongside the "User Settings" button, and any direct messages.
 
@@ -53,7 +53,7 @@ Acceptance Criteria:
 * I should be able to create or join a new server from this section.
 * I should see a list of channels within each server.
 
-## Server:
+# Server:
 Create:
 As a user, I want to create a new server so that I can organize my channels and invite members.
 
@@ -87,7 +87,7 @@ Acceptance Criteria:
 * There should be red error messages for each input if they do not pass validation.
 * When changes are saved, the updated details should be reflected in the server overview.
 
-##Delete:
+## Delete:
 As the owner of a server, I want to be able to delete a server that is no longer needed.
 
 Acceptance Criteria:
@@ -100,8 +100,9 @@ Acceptance Criteria:
 * Deleting should redirect to the user's home page.
 
 
-Channel:
-Create:
+# Channel:
+
+##Create:
 As a server member, I want to create a new channel within a server.
 
 Acceptance Criteria:
@@ -144,8 +145,9 @@ Acceptance Criteria:
 * Confirming the deletion should permanently remove the channel and its associated messages.
 * Deleting should redirect to the server default channel if it exists.
 
-## Messages:
-Send:
+# Messages:
+
+##Create:
 As a user, I want to send messages in a channel to communicate with other members.
 
 Acceptance Criteria:
