@@ -23,7 +23,7 @@
 * Users should be able to add reactions to a message.
 * Users should be able to remove their reaction(s) from a message.
 
-# BONUS
+# Bonus
 
 ## Threads
 * Users should be able to view all threads within a channel.
