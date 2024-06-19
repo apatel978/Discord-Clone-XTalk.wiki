@@ -102,7 +102,7 @@ Acceptance Criteria:
 
 # Channel:
 
-##Create:
+## Create:
 As a server member, I want to create a new channel within a server.
 
 Acceptance Criteria:
@@ -147,7 +147,7 @@ Acceptance Criteria:
 
 # Messages:
 
-##Create:
+## Create:
 As a user, I want to send messages in a channel to communicate with other members.
 
 Acceptance Criteria:
