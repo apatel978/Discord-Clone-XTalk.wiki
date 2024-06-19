@@ -38,8 +38,8 @@ Acceptance Criteria:
 As a registered user, I want to be able to log out of my account securely to ensure security of my information.
 
 Acceptance Criteria:
-* User profile should have a "User Settings" button where I am redirected to my account settings.
-* The settings page should have my email, username and a "Log Out" button.
+* The user profile should have a "User Settings" button where I am redirected to my account settings.
+* The settings page should have my email, username, and a "Log Out" button.
 * After logging out, I should be redirected to the landing page.
 
 ## Home Page
@@ -47,5 +47,127 @@ Acceptance Criteria:
 As a logged in user, I should have a home page that gives me an overview of all the servers I am a part of, my username alongside the "User Settings" button, and any direct messages.
 
 Acceptance Criteria:
-I should see a list of servers I have joined on the left.
-I should see
+* I should see a list of servers I have joined on the left.
+* Each server should have the on image and upon hovering over I should see the server name.
+* !!Clicking on the server icon u should be able to see list of channels. 
+* I should be able to create or join a new server from this section.
+* I should see a list of channels within each server.
+
+## Server:
+Create:
+As a user, I want to create a new server so that I can organize my channels and invite members.
+
+Acceptance Criteria:
+
+* There should be a 'Create Server' button on the home page.
+* Clicking the 'Create Server' button should open a form that asks for the server name and optionally, a server icon.
+* A user should not be able to submit an empty form when creating a server.
+* If the server input field is empty 'Create' button should be disabled.
+* After creation, I should be redirected to the new server's overview page with a 'Welcome message'.
+* The server should now be visible in the server list on the user's dashboard.
+
+## Read:
+As a user, I want to view all my servers and their associated channels.
+
+Acceptance Criteria:
+* On the server overview, there should be a header with the server icon and server name.
+* On top of the Page, I should be able to see a drop-down menu with 'Server name', 'Create channel' 'Edit', and 'Delete.
+* The main content section should show the server description and a list of channels.
+* There should be a button that reads 'Add Channel' on the server detail page that allows the user to add a new channel to that server.
+
+## Update:
+As the owner of a server, I want the ability to update server details, such as the server name and icon.
+
+Acceptance Criteria:
+
+* As the owner of a server, I should be able to click the ‘Edit’ button from the dropdown.
+* There should be a modal with a title of ‘Update Server’.
+* There should be inputs for the server name and server icon with the current server data being rendered in the form.
+* Name and icon should be required.
+* There should be red error messages for each input if they do not pass validation.
+* When changes are saved, the updated details should be reflected in the server overview.
+
+##Delete:
+As the owner of a server, I want to be able to delete a server that is no longer needed.
+
+Acceptance Criteria:
+
+* As the owner of a server, I should be able to click the ‘Delete’ button from the dropdown.
+* A modal should pop up with the title 'Confirm Delete'.
+* There should be a message warning that all associated channels will be deleted.
+* There should be cancel and delete buttons.
+* Confirming the deletion should permanently remove the server and its associated channels.
+* Deleting should redirect to the user's home page.
+
+
+Channel:
+Create:
+As a server member, I want to create a new channel within a server.
+
+Acceptance Criteria:
+
+* On the server detail page, there should be an "Add Channel" button.
+* Clicking the "Add Channel" button should open a form that asks for the channel name.
+* A user should not be able to submit an empty form when creating a channel.
+* There should be red error messages for each input if they do not pass validation.
+* After creation, the channel should be visible in the channel list on the server detail page.
+
+## Read:
+As a user, I want to view all channels within a server.
+
+Acceptance Criteria:
+
+* From the server detail page, the user should see a list of all channels within that server.
+* Clicking on any channel should open the channel and show the message history.
+
+## Update:
+As the owner of a channel, I want the ability to update channel details, such as the channel name.
+
+Acceptance Criteria:
+
+* As the owner of a channel, I should be able to click an 'Edit' button next to the channel name.
+* There should be a modal with a title of ‘Update Channel’.
+* There should be an input for the channel name with the current channel name being rendered in the form.
+* The name should be required.
+* There should be red error messages if the input does not pass validation.
+* When changes are saved, the updated name should be reflected in the channel list.
+
+## Delete:
+As the owner of a channel, I want to be able to delete a channel that is no longer needed.
+
+Acceptance Criteria:
+
+* As the owner of a channel, I should be able to click a ‘Delete’ button next to the channel name.
+* A modal should pop up with the title 'Confirm Delete'.
+* There should be a message warning that all associated messages will be deleted.
+* There should be cancel and delete buttons.
+* Confirming the deletion should permanently remove the channel and its associated messages.
+* Deleting should redirect to the server default channel if it exists.
+
+## Messages:
+Send:
+As a user, I want to send messages in a channel to communicate with other members.
+
+Acceptance Criteria:
+
+* There should be a message input field at the bottom of the channel view.
+* I should be able to type a message in the input field.
+* Pressing 'Enter' should send the message.
+* The sent message should appear in the message list.
+
+## Read:
+As a user, I want to view messages in a channel.
+
+Acceptance Criteria:
+
+* The message list should display messages in chronological order.
+* Each message should show the sender's username and timestamp.
+
+## Delete:
+As the owner of a message, I want to be able to delete my messages.
+
+Acceptance Criteria:
+
+* Upon hovering over their owned message, the user should see a "Delete" button.
+* Clicking the "Delete" button should prompt a confirmation Modal.
+* Confirming the deletion should remove the message from the message list.
