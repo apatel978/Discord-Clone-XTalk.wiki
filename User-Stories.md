@@ -54,7 +54,7 @@ Acceptance Criteria:
 * I should see a list of channels within each server.
 
 # Server:
-Create:
+## Create:
 As a user, I want to create a new server so that I can organize my channels and invite members.
 
 Acceptance Criteria:
@@ -173,3 +173,43 @@ Acceptance Criteria:
 * Upon hovering over their owned message, the user should see a "Delete" button.
 * Clicking the "Delete" button should prompt a confirmation Modal.
 * Confirming the deletion should remove the message from the message list.
+
+## Edit:
+As the owner of a message, I want to be able to edit my messages.
+
+Acceptance Criteria:
+
+Upon hovering over their owned message, the user should see an "Edit" button.
+* Clicking the "Edit" button should make the message editable.
+* The edited message should show a "Save" button to confirm the changes.
+* The edited message should show an "Edited" label next to the timestamp.
+
+# Reactions:
+
+##Create:
+As a user, I want to add reactions to messages to express my emotions or responses quickly.
+
+Acceptance Criteria:
+
+There should be an "Emoji" button/icon next to each message.
+Clicking the "Emoji" button/icon should open a list of available emojis.
+I should be able to select an emoji to react to the message.
+The selected reaction should appear below the message, along with a count if multiple users add the same reaction.
+
+##Read Reactions:
+As a user, I want to view reactions to messages to see how others have responded.
+
+Acceptance Criteria:
+
+Reactions should be displayed below each message.
+Each reaction should display the emoji and the count of users who have reacted with that emoji.
+Hovering over a reaction should display a tooltip with the usernames of users who added that reaction.
+Update Reaction:
+
+## Delete:
+As a user, I want to be able to delete my reaction.
+
+Acceptance Criteria:
+
+The user should be able to remove the reaction.
+The count of reactions should decrease 
