@@ -186,7 +186,7 @@ Upon hovering over their owned message, the user should see an "Edit" button.
 
 # Reactions:
 
-##Create:
+## Create:
 As a user, I want to add reactions to messages to express my emotions or responses quickly.
 
 Acceptance Criteria:
@@ -196,7 +196,7 @@ Clicking the "Emoji" button/icon should open a list of available emojis.
 I should be able to select an emoji to react to the message.
 The selected reaction should appear below the message, along with a count if multiple users add the same reaction.
 
-##Read Reactions:
+## Read Reactions:
 As a user, I want to view reactions to messages to see how others have responded.
 
 Acceptance Criteria:
