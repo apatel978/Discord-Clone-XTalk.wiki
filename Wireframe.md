@@ -1,20 +1,20 @@
 # CrossTalk Wireframe
 
-* Landing
+### Landing
 ![Landing Page](https://github.com/apatel978/Discord-Clone-XTalk/assets/143284398/fff91db1-c63c-41ae-9e7a-36217be8218a)
 
-* Login
+### Login
 ![Login Page](https://github.com/apatel978/Discord-Clone-XTalk/assets/143284398/1f1aebf8-5466-4e0f-8647-35c00d4f4a3c)
 
-* Create an account
+### Create an account
 ![Create Account](https://github.com/apatel978/Discord-Clone-XTalk/assets/143284398/ef73b147-ac40-475d-b5f1-c04bf0431e80)
 
-* Main/Server Overview
+### Main/Server Overview
 ![Main Page](https://github.com/apatel978/Discord-Clone-XTalk/assets/143284398/ba71cb4d-3982-4922-9a4d-e0758da94538)
 
 ## Servers
 
-* Create Server
+### Create Server
 ![Create Server](https://github.com/apatel978/Discord-Clone-XTalk/assets/143284398/e3c20548-73a0-47e1-8edf-3fc6ff36590a)
 
 * New Server
